@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Background: Light Lilac (#EBE1FF)
+Primary Text: Dark Navy Blue (#0F1E36)
+Accent (CTA): Electric Pink (#FF4B72)
+Secondary Accent: Soft Yellow (#FFD766)-->
+  <style>
+    .navbar-brand{
+      color: #0F1E36;
+      
+
+    }
+
+    .navbar-toggler {
+      color: #0F1E36;
+    }
+
+
+  </style>
+</head>
+<body>
+  
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><b>Drip Theory</b></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5 flex-grow-1 d-flex flex-column justify-content-center align-items-center">
+    <div class="card p-4 shadow-sm w-100 border-0" style="max-width: 600px;" data-aos="flip-left">
+      <h1 style="text-align: center; font-family:Georgia, 'Times New Roman', Times, serif; color: rgb(10, 10, 70);">CONTACT US</h1>
+      <div>
+        <form action=""  method="POST" style="padding:10px;">
+          <label for="username">Name: </label>
+          <input type="text" id="username" placeholder="Jane" required><br><br>
+        
+          <label for="email">Email: </label>
+          <input type="email" id="email" placeholder="JDoe@gmail.com"><br><br>
+
+          <label for="phone">Phone Number: </label>
+          <input type="tel" id="phone" placeholder="012 345 6789" pattern="[0-9]{10}"><br><br>
+
+          <div class="message-box">
+            <label for="userMessage" class="form-label small fw-bold text-uppercase">Message Detail: </label>
+            <textarea class="form-control rounded-0" id="userMessage" rows="4" cols="50" Placeholder="How can we assist you?" required></textarea>
+          </div><br><br>
+       </form>
+     </div>
+    </div>
+  </main>
+  <footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2026 Drip Theory. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
